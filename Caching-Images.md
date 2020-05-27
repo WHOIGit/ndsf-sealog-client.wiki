@@ -11,7 +11,7 @@ The Sealog server might send a reference to an image like so:
 
 This path is relative to the server's `IMAGE_PATH` configuration variable, the directory on the filesystem where images are saved, in [path_constants.js](https://github.com/WHOIGit/ndsf-sealog-server/blob/master/config/path_constants.js.dist).
 
-The files in `IMAGE_PATH` are served by the Sealog server by [this route](https://github.com/WHOIGit/ndsf-sealog-server/blob/master/routes/default.js#L418) with the URL given by `IMAGE_ROUTE`, namely `/files/cruises`. Thus, the above image would be served at
+The files in `IMAGE_PATH` are served by the Sealog server by [this route](https://github.com/WHOIGit/ndsf-sealog-server/blob/master/routes/default.js#L418) with the URL given by `IMAGE_ROUTE`, namely `/files/images`. Thus, the above image would be served at
 
     https://ndsfdh4-vm.whoi.edu:9443/sealog-server/files/images/J2-1245/SciCam/SciCam.20200202_070035573.jpg
 
